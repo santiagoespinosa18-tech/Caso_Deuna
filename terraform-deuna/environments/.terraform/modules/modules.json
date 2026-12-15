@@ -1,0 +1,1 @@
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"aurora","Source":"../../modules/aurora","Dir":"../../modules/aurora"},{"Key":"bucket","Source":"../../modules/s3","Dir":"../../modules/s3"},{"Key":"kms","Source":"../../modules/kms","Dir":"../../modules/kms"},{"Key":"secret","Source":"../../modules/secret","Dir":"../../modules/secret"}]}
