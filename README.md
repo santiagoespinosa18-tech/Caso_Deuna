@@ -7,7 +7,7 @@ En cada una de las carpetas se encuentra un archivo PDF con el detalle de las ta
 
 En la carpeta denominada "terraform-deuna" se encuentra el repositorio Terraform.
 
-Muchas gracias por la oportunidad, espero poder cumplir sus espectativas.
+Muchas gracias por la oportunidad, espero poder cumplir sus expectativas.
 
 Cordialmente,
 
