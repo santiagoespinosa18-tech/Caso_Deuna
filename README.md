@@ -5,4 +5,10 @@ INSTRUCCIONES:
 
 En cada una de las carpetas se encuentra un archivo PDF con el detalle de las tareas solicitadas.
 
-En la carpeta denominada 
+En la carpeta denominada "terraform-deuna" se encuentra el repositorio Terraform.
+
+Muchas gracias por la oportunidad, espero poder cumplir sus espectativas.
+
+Cordialmente,
+
+Santiago Espinosa
